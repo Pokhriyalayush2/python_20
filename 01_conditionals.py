@@ -1,0 +1,14 @@
+# if else statement
+
+a = int(input("enter your age: "))  # input function always returns a string, so we need to convert it to an integer using int() function.
+
+if(a>=18):
+    print("you are eligible to drive🚗") # if the condition is true then this block of code will be executed. space is indentation is very important in python, it is used to define the scope of the code. in this case, the block of code under if statement is indented, which means it will be executed only if the condition is true.
+    print("lets make your license") # this line will be executed only if the condition is true, because it is indented under the if statement.
+
+else:
+    print("❌ you are not eligible to drive") # if the condition is false then else condition work, this block of code will be executed. space is indentation is very important in python, it is used to define the scope of the code. in this case, the block of code under else statement is indented, which means it will be executed only if the condition is false.
+    print("wait for some time") # this line will be executed only if the condition is false, because it is indented under the else statement.
+
+print("end of the program👋") # this line will be executed regardless of the condition, because it is not indented under any statement.
+print(a)
